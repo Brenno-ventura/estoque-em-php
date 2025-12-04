@@ -90,15 +90,7 @@ echo '
        <!-- Image and text center -->
       <div class="row">
 
-        <div class="col-md-12 text-center">
-          <img class="rounded" style="max-width:60%;" src="dist/img/logo_pix.png" alt="logo" /> 
-        </div>
-        <div class="col-md-12 text-center">  
-        <h1 style="text-align:center" > Olá <b>'.$username.'</b>, seja bem vindo <br> ao seu Controle de estoque em PHP!</h1>
-        <h3><a href="https://www.youtube.com/watch?v=5P9djMO2Soo&list=PLBiFBs8xc7Wk7GJu_GmJQNtY4FebJ6H8x" target="_blank">Link para a playlist do projeto</a></h3>
-        <p>Aproveite para se inscrever no canal</p>       
-
-        <div class="g-ytsubscribe" data-channel="ftptiago" data-layout="default" data-count="hidden"></div>
+        
         
         </div>
       </div>

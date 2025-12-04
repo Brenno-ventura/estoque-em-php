@@ -4,7 +4,7 @@ require_once '../../layout/script.php';
 require_once '../../App/Models/fabricante.class.php';
 
 echo $head;
-echo $header;
+echo $header;   
 echo $aside;
 
 
